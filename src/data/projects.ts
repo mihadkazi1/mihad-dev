@@ -30,7 +30,29 @@ alt: 'Echoes of Sonargaon: The Cursed Guardian gameplay',
     'Browser-based mobile AR gameplay',
   ],
 },
-
+{
+  id: 'iub-lost-and-found',
+  title: 'IUB Lost & Found',
+  category: 'Web Development',
+  description: 'A full-stack campus platform that helps university students report, search, and manage lost and found items with secure authentication and role-based access.',
+  details:
+    'An independently developed full-stack web application featuring student registration, JWT-based authentication, refresh-session management, password changes, and student profile management. Students can create, search, filter, view, edit, resolve/reopen, and delete their own lost and found reports, with optional item photo uploads. The platform also includes protected student contact information, owner-based access control, and an admin dashboard for student management. This is an independent student demonstration project, not an official IUB service.',
+  technologies: ['React', 'TypeScript', 'Python', 'FastAPI', 'PostgreSQL', 'JWT'],
+  github: 'https://github.com/maishatuljikri/2330841-maishatul-FindIt-',
+  demo: 'https://2330841-maishatul-findit.vercel.app/',
+  featured: false,
+  year: '2026',
+  highlights: [
+    'Student registration and JWT authentication',
+    'Secure session management and password change',
+    'Lost & Found reporting, search, and filtering',
+    'Optional photo uploads and detailed item views',
+    'Owner-based report management and access control',
+    'Student profiles and protected contact information',
+    'Admin dashboard and role-based access control',
+    'Responsive user interface',
+  ],
+},
 
 
 {
