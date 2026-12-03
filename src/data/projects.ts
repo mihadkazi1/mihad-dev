@@ -38,6 +38,7 @@ alt: 'Echoes of Sonargaon: The Cursed Guardian gameplay',
   details:
     'An independently developed full-stack web application featuring student registration, JWT-based authentication, refresh-session management, password changes, and student profile management. Students can create, search, filter, view, edit, resolve/reopen, and delete their own lost and found reports, with optional item photo uploads. The platform also includes protected student contact information, owner-based access control, and an admin dashboard for student management. This is an independent student demonstration project, not an official IUB service.',
   technologies: ['React', 'TypeScript', 'Python', 'FastAPI', 'PostgreSQL', 'JWT'],
+  image: 'https://github.com/mihadkazi1/mihad-dev/blob/main/public/images/LOST%20AND%20FOUND.png',
   github: 'https://github.com/maishatuljikri/2330841-maishatul-FindIt-',
   demo: 'https://2330841-maishatul-findit.vercel.app/',
   featured: false,
