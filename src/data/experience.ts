@@ -1,6 +1,24 @@
 import type { ExperienceItem } from '../lib/types'
 
 export const experience: ExperienceItem[] = [
+
+  
+{
+  role: 'Web Developer Intern',
+  company: 'Your Academy',
+  location: 'Bangladesh · Remote',
+  period: 'Dec 2026 – Present',
+  current: true,
+  description: [
+    'Working as a paid Web Developer Intern, contributing to the development and maintenance of a production EdTech platform.',
+    'Building full-stack features using Next.js, React, TypeScript, and NestJS.',
+    'Developing admin dashboards and dynamic question bank management systems.',
+    'Implementing DOCX, Excel, and CSV import functionalities.',
+    'Working with Prisma ORM and PostgreSQL.',
+    'Improving UI/UX, application performance, and reliability while contributing to testing and production deployment.',
+  ],
+},
+
   {
     role: 'Game Developer Intern',
     company: 'Battery Low Interactive Limited',
